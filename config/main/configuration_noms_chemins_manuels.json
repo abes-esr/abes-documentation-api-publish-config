@@ -1,5 +1,21 @@
 [
 {
+ "name": "FAQ Projet Orion",
+"cheminScenari": "/FAQ_ProjetOrion/00-Structure/faq-projet-orion.pub",
+"cheminDeploiement": "/faq-projet-orion/",
+"type": "reference",
+"atelier": "Clarivate"
+},
+
+ {
+ "name": "La Ruche des CPO",
+"cheminScenari": "/LaRucheDesCPO/00-Structure/la-ruche-des-cpo.pub",
+"cheminDeploiement": "/orion/ruche-des-cpo",
+"type": "reference",
+"atelier": "Clarivate"
+},
+ 
+{
  "name": "Formation - Sucoordi sequence 01",
 "cheminScenari": "/01-Formation/AutoformationSuCoordi/01-TravaillerDansLeReseauSudoc/00-Structure/TravaillerDansLeReseauSudoc.pub",
 "cheminDeploiement": "/formation/sucoordi/sequence1",
@@ -133,14 +149,6 @@
 "cheminDeploiement": "/formation/pid/testezSerie2",
 "type": "formation-web",
 "atelier": "Documentation"
-},
- 
-{
- "name": "Formation - FAQ Projet Orion",
-"cheminScenari": "/FAQ_ProjetOrion/00-Structure/faq-projet-orion.pub",
-"cheminDeploiement": "/faq-projet-orion/",
-"type": "reference",
-"atelier": "Clarivate"
 },
 
 {
