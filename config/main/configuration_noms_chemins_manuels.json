@@ -640,6 +640,14 @@
 },
 
 {
+ "name": "GM - LogicielWinIBW - Assistant Rameau",
+"cheminScenari": "ManuelsGm/LogicielWinibw/AssistantRameau/00-Structure/assistant-rameau.pub",
+"cheminDeploiement": "/guide/html/manuels/logiciel_winibw/assistant_rameau",
+"type": "reference",
+"atelier": "Documentation"
+},
+ 
+{
  "name": "GM - LogicielWinIBW - Astuces de saisie dans WinIBW",
 "cheminScenari": "ManuelsGm/LogicielWinibw/Astuces/00-Structure/AstucesSaisie.pub",
 "cheminDeploiement": "/guide/html/manuels/logiciel_winibw/astuces_saisie",
