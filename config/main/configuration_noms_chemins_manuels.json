@@ -7,6 +7,62 @@
 "atelier": "Clarivate"
 },
 
+{
+ "name": "Formation présentielle diaporama",
+"cheminScenari": "/GrainsDiffusesAuxCPO/FormationPresentielle/00-Structure/exemple-support.pub",
+"cheminDeploiement": "/orion/grains-diffuses-aux-cpo/presentielle-de-formation/diaporama",
+"type": "trainingS",
+"atelier": "Clarivate"
+},
+
+{
+ "name": "Formation présentielle PDF stagiaire",
+"cheminScenari": "/GrainsDiffusesAuxCPO/FormationPresentielle/00-Structure/exemple-support.pub",
+"cheminDeploiement": "/orion/grains-diffuses-aux-cpo/presentielle-de-formation/stagiaire",
+"type": "traineeP",
+"atelier": "Clarivate"
+},
+
+{
+ "name": "Formation présentielle PDF formateur",
+"cheminScenari": "/GrainsDiffusesAuxCPO/FormationPresentielle/00-Structure/exemple-support.pub",
+"cheminDeploiement": "/orion/grains-diffuses-aux-cpo/presentielle-de-formation/formateur",
+"type": "trainerP",
+"atelier": "Clarivate"
+},
+
+{
+ "name": "Formation web",
+"cheminScenari": "/GrainsDiffusesAuxCPO/FormationWeb/00-Structure/exemple-supportWeb.pub",
+"cheminDeploiement": "/orion/grains-diffuses-aux-cpo/formation-web",
+"type": "tutorialW",
+"atelier": "Clarivate"
+},
+
+{
+ "name": "Exemple guide",
+"cheminScenari": "/GrainsDiffusesAuxCPO/Guide/00-Structure/exemple-guide.pub",
+"cheminDeploiement": "/orion/grains-diffuses-aux-cpo/guide",
+"type": "guideW",
+"atelier": "Clarivate"
+},
+
+{
+ "name": "Exemple guide",
+"cheminScenari": "/GrainsDiffusesAuxCPO/Guide/00-Structure/exemple-guide.pub",
+"cheminDeploiement": "/orion/grains-diffuses-aux-cpo/guide",
+"type": "guideP",
+"atelier": "Clarivate"
+},
+
+{
+ "name": "Exemple site de référence",
+"cheminScenari": "/GrainsDiffusesAuxCPO/SiteDeReference/00-Structure/exemple-siteRef.pub",
+"cheminDeploiement": "/orion/grains-diffuses-aux-cpo/site-de-reference",
+"type": "referenceW",
+"atelier": "Clarivate"
+},
+ 
  {
  "name": "La Ruche des CPO",
 "cheminScenari": "/LaRucheDesCPO/00-Structure/la-ruche-des-cpo.pub",
