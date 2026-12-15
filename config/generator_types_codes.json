@@ -3,5 +3,7 @@
   "guide" : "guideW",
   "formation-web" : "tutorialW",
   "diaporama" : "trainingS",
+  "formateur-pdf" : "trainerP",
+  "stagiaire-pdf" : "traineeP",
   "guide-pdf" : "guideP"
 }
