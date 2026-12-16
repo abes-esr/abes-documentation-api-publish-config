@@ -35,7 +35,7 @@
  "name": "Exemple Formation web",
 "cheminScenari": "/GrainsDiffusesAuxCPO/FormationWeb/00-Structure/exemple-supportWeb.pub",
 "cheminDeploiement": "/orion/grains-diffuses-aux-cpo/formation-web",
-"type": "tutorialW",
+"type": "formation-web",
 "atelier": "Clarivate"
 },
 
