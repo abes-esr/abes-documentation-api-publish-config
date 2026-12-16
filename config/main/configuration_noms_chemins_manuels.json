@@ -11,7 +11,7 @@
  "name": "Exemple Formation présentielle diaporama",
 "cheminScenari": "/GrainsDiffusesAuxCPO/FormationPresentielle/00-Structure/exemple-support.pub",
 "cheminDeploiement": "/orion/grains-diffuses-aux-cpo/presentielle-de-formation/diaporama",
-"type": "trainingS",
+"type": "diaporama",
 "atelier": "Clarivate"
 },
 
@@ -19,7 +19,7 @@
  "name": "Exemple Formation présentielle PDF stagiaire",
 "cheminScenari": "/GrainsDiffusesAuxCPO/FormationPresentielle/00-Structure/exemple-support.pub",
 "cheminDeploiement": "/orion/grains-diffuses-aux-cpo/presentielle-de-formation/stagiaire",
-"type": "traineeP",
+"type": "formateur-pdf",
 "atelier": "Clarivate"
 },
 
@@ -27,7 +27,7 @@
  "name": "Exemple Formation présentielle PDF formateur",
 "cheminScenari": "/GrainsDiffusesAuxCPO/FormationPresentielle/00-Structure/exemple-support.pub",
 "cheminDeploiement": "/orion/grains-diffuses-aux-cpo/presentielle-de-formation/formateur",
-"type": "trainerP",
+"type": "stagiaire-pdf",
 "atelier": "Clarivate"
 },
 
@@ -43,7 +43,7 @@
  "name": "Exemple Guide",
 "cheminScenari": "/GrainsDiffusesAuxCPO/Guide/00-Structure/exemple-guide.pub",
 "cheminDeploiement": "/orion/grains-diffuses-aux-cpo/guide",
-"type": "guideW",
+"type": "guide",
 "atelier": "Clarivate"
 },
 
@@ -51,7 +51,7 @@
  "name": "Exemple Guide PDF",
 "cheminScenari": "/GrainsDiffusesAuxCPO/Guide/00-Structure/exemple-guide.pub",
 "cheminDeploiement": "/orion/grains-diffuses-aux-cpo/guide",
-"type": "guideP",
+"type": "guide-pdf",
 "atelier": "Clarivate"
 },
 
@@ -59,7 +59,7 @@
  "name": "Exemple Site de référence",
 "cheminScenari": "/GrainsDiffusesAuxCPO/SiteDeReference/00-Structure/exemple-siteRef.pub",
 "cheminDeploiement": "/orion/grains-diffuses-aux-cpo/site-de-reference",
-"type": "referenceW",
+"type": "reference",
 "atelier": "Clarivate"
 },
  
